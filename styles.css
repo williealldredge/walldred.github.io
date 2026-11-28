@@ -153,7 +153,61 @@ footer p {
   margin: 4px 0;
 }
 
+/* Harvest calendar page */
+section[id] table {
+  margin-bottom: 8px;
+}
+
+.jump-links {
+  font-weight: bold;
+}
+
+.tips li {
+  margin-bottom: 6px;
+}
+
+/* Recipes page */
+.recipes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.recipe {
+  padding: 12px 16px;
+  background-color: #ffffff;
+  border: 1px solid #9aa58a;
+  border-radius: 6px;
+}
+
+.recipe h3 {
+  margin: 0 0 4px;
+  color: #b5651d;
+}
+
+.recipe h4 {
+  margin: 10px 0 4px;
+  color: #2f5226;
+}
+
+.recipe-info {
+  margin: 0;
+  font-size: 0.9rem;
+  font-style: italic;
+  color: #5a5a5a;
+}
+
+.recipe ul,
+.recipe ol {
+  margin: 0;
+  padding-left: 22px;
+}
+
 @media (max-width: 700px) {
+  .recipes {
+    grid-template-columns: 1fr;
+  }
+
   .intro {
     flex-direction: column;
   }
